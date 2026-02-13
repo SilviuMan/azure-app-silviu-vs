@@ -1,10 +1,17 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>azure_app_silviu_vs</RootNamespace>
+    <ApplicationInsightsResourceId>/subscriptions/6def5bc1-0133-4c50-9fc9-c89f323f57bf/resourcegroups/az-group-rg/providers/microsoft.insights/components/azure-app-silviu-vs</ApplicationInsightsResourceId>
+    <UserSecretsId>fee34fcc-4726-4c8d-b49f-e11cc4519b2a</UserSecretsId>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Identity" Version="1.17.0" />
+    <PackageReference Include="Microsoft.ApplicationInsights.AspNetCore" Version="2.23.0" />
+  </ItemGroup>
 
 </Project>
