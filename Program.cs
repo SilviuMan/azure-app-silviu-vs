@@ -1,5 +1,10 @@
 using Azure.Identity;
+using azure_app_silviu_vs.wwwroot.data;
+using Microsoft.EntityFrameworkCore;
 var builder = WebApplication.CreateBuilder(args);
+
+var connectionString = builder.Configuration.GetConnectionString("AzureSqlConection");
+builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(connectionString)); 
 
 // Add services to the container.
 builder.Services.AddRazorPages();
